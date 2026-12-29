@@ -22,6 +22,10 @@ sudo lsinitrd "/boot/initramfs-$(uname -r).img" | rg 'ryu-ink\.plymouth|ryu-ink/
 
 La commande reconstruit l’initramfs du noyau en cours. Les trois fichiers listés permettent de vérifier que le moteur, le thème et le fond sont présents avant le redémarrage sur ce noyau.
 
+## Installer sur CachyOS
+
+`sudo bash installer.sh` détecte `mkinitcpio`, ajoute le module `plymouth` à `HOOKS` s’il manque, vérifie une image d’essai, puis refait les images de démarrage (avec `limine-mkinitcpio` si Limine est utilisé). Pour revenir en arrière, choisir un autre thème avec `sudo plymouth-set-default-theme`, puis lancer `sudo limine-mkinitcpio` ou `sudo mkinitcpio -P`.
+
 ## Rétablir le thème précédent
 
 Le thème d’origine de la session est `bgrt`. Si ton thème précédent portait un autre nom, substitue-le à `bgrt`.
