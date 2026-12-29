@@ -1,0 +1,65 @@
+[Plymouth Theme]
+Name=Ryū Ink
+Description=Dragon à l’encre et yin-yang en lavis rotatif
+ModuleName=two-step
+
+[two-step]
+Font=Cantarell 12
+TitleFont=Cantarell 24
+ImageDir=/usr/share/plymouth/themes/ryu-ink
+ScaleBackgroundImage=true
+BackgroundStartColor=0x101014
+BackgroundEndColor=0x101014
+HorizontalAlignment=.5
+VerticalAlignment=.94
+DialogHorizontalAlignment=.5
+DialogVerticalAlignment=.82
+TitleHorizontalAlignment=.5
+TitleVerticalAlignment=.62
+ProgressBarHorizontalAlignment=.5
+ProgressBarVerticalAlignment=.78
+ProgressBarBackgroundColor=0x3c3034
+ProgressBarForegroundColor=0xc35952
+MessageBelowAnimation=true
+Transition=none
+TransitionDuration=0.0
+
+[boot-up]
+UseAnimation=true
+UseEndAnimation=false
+
+[shutdown]
+UseAnimation=true
+UseEndAnimation=false
+
+[reboot]
+UseAnimation=true
+UseEndAnimation=false
+
+[updates]
+UseAnimation=false
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Installation des mises à jour…
+SubTitle=Ne pas éteindre l’ordinateur
+
+[system-upgrade]
+UseAnimation=false
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Mise à niveau du système…
+SubTitle=Ne pas éteindre l’ordinateur
+
+[firmware-upgrade]
+UseAnimation=false
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Mise à jour du micrologiciel…
+SubTitle=Ne pas éteindre l’ordinateur
+
+[system-reset]
+UseAnimation=false
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Réinitialisation du système…
+SubTitle=Ne pas éteindre l’ordinateur
