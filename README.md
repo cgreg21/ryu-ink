@@ -21,4 +21,13 @@ gh release create v2 dist/Ryu-Ink.tar.zst
 
 ## Licences
 
-Les actions et les icônes symboliques viennent de WhiteSur, sous licence GPL-3.0 (`COPYING.WhiteSur` dans l'archive). Les images du champ de mot de passe viennent de Plymouth (`Plymouth/COPYING-Plymouth`).
+[0BSD](LICENSE) pour les créations de Ryū Ink : icônes dessinées, curseurs, écran de démarrage et scripts. Utilisation, modification et redistribution libres, sans condition.
+
+Deux exceptions gardent leur licence d'origine :
+
+| Éléments | Origine | Licence |
+|---|---|---|
+| Dans l'archive : actions, icônes symboliques et autres icônes reprises de WhiteSur | [WhiteSur](https://github.com/vinceliuice/WhiteSur-icon-theme), de vinceliuice et contributeurs | [GPL-3.0](LICENSE.GPL-3.0) |
+| Dans `Plymouth/ryu-ink/` : `bullet.png`, `capslock.png`, `entry.png`, `keyboard.png`, `keymap-render.png` et `lock.png` | Thème Spinner de Plymouth | [GPL-2.0](Plymouth/COPYING-Plymouth) |
+
+Les illustrations de Ryū Ink ont été générées avec OpenAI.
